@@ -2,7 +2,7 @@
 
 One place for a GTA real estate team's leads. Website forms, ad tools and other apps send leads in; agents list them, open them, and move them through the pipeline.
 
-**Live:** `https://<your-app>.vercel.app` · **Stack:** Next.js 16 route handlers (TypeScript), Supabase Postgres, Zod, libphonenumber-js, Vitest
+**Live:** `https://leads-api-ecru.vercel.app` · **Stack:** Next.js 16 route handlers (TypeScript), Supabase Postgres, Zod, libphonenumber-js, Vitest
 
 ## Run it
 
